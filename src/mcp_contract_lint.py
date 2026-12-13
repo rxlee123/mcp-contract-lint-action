@@ -56,7 +56,7 @@ class Linter:
 
     def issue(self, rule, path, warning=False):
         target = self.warnings if warning else self.errors
-        target.append(dict(rule=rule, file=self.source, path=path))
+        target.append({"rule": rule, "file": self.source, "path": path})
 
     def schema(self, s, path, root=True):
         if not root and isinstance(s, bool):

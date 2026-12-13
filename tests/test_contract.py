@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 import pytest
+
 from src.mcp_contract_lint import Linter, main, valid_uri
 
 
@@ -311,7 +312,7 @@ def test_process(args, code, status, workspace):
     save("snapshot", tool())
     script = Path(__file__).resolve().parents[1] / "src/mcp_contract_lint.py"
     result = subprocess.run(
-        [sys.executable, "-I", script, "--manifest-file=snapshot", *args]
+        [sys.executable, "-I", script, "--manifest-file=snapshot", *args], check=False
     )
     assert result.returncode == code
     if status:
