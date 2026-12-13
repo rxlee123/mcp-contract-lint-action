@@ -74,3 +74,13 @@ python3.12 -m pytest -q
 ## Optional paid resources from RannyX
 
 The linter is free under the [MIT license](LICENSE). For server implementation examples, the [MCP Server Production Starter Kit ($19)](https://rxlee3.gumroad.com/l/cjxqmp) includes production stdio and HTTP templates, 79 tests and 20 HTTP contract tests. The [Complete 5-in-1 AI Agent & MCP Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg) includes 521 tests and saves $52 compared with separate purchases. [Browse the storefront](https://rxlee123.github.io/).
+
+## RannyX tools, servers & services
+
+Try [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
+
+Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
+
+[RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [MCP Server Production Starter Kit ($19)](https://rxlee3.gumroad.com/l/cjxqmp) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
+
+<!-- RannyX ecosystem links -->
