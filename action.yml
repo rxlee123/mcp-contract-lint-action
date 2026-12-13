@@ -1,0 +1,61 @@
+name: MCP Contract Lint
+description: Lint tools, resources and prompts from MCP JSON-RPC list results offline.
+author: RannyX
+branding:
+  icon: check-square
+  color: blue
+inputs:
+  manifest-file:
+    description: JSON snapshot path or glob
+    required: true
+  baseline-file:
+    description: Previous tools snapshot for compatibility checks
+    default: ''
+  strict-descriptions:
+    description: Treat missing or placeholder descriptions as errors
+    default: 'true'
+  require-output-schema:
+    description: Require outputSchema for every tool
+    default: 'false'
+  max-tools:
+    description: Total tool limit across snapshots
+    default: '100'
+  fail-on-error:
+    description: Return a failing exit code on errors
+    default: 'true'
+outputs:
+  status:
+    description: pass or fail
+    value: ${{ steps.lint.outputs.status }}
+  tools-checked:
+    description: Number of tool entries
+    value: ${{ steps.lint.outputs.tools-checked }}
+  errors-count:
+    description: Error total
+    value: ${{ steps.lint.outputs.errors-count }}
+  warnings-count:
+    description: Warning total
+    value: ${{ steps.lint.outputs.warnings-count }}
+  report-path:
+    description: JSON report path
+    value: ${{ steps.lint.outputs.report-path }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - id: lint
+      shell: bash
+      env:
+        SNAPSHOT: ${{ inputs.manifest-file }}
+        BASELINE: ${{ inputs.baseline-file }}
+        STRICT: ${{ inputs.strict-descriptions }}
+        OUTPUT_SCHEMA: ${{ inputs.require-output-schema }}
+        LIMIT: ${{ inputs.max-tools }}
+        FAIL_ERRORS: ${{ inputs.fail-on-error }}
+      run: |
+        python -I "$GITHUB_ACTION_PATH/src/mcp_contract_lint.py" \
+          --manifest-file="$SNAPSHOT" --baseline-file="$BASELINE" \
+          --strict-descriptions="$STRICT" --require-output-schema="$OUTPUT_SCHEMA" \
+          --max-tools="$LIMIT" --fail-on-error="$FAIL_ERRORS"
