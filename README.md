@@ -1,5 +1,7 @@
 # MCP Contract Lint
 
+[![CI](https://github.com/rxlee123/mcp-contract-lint-action/actions/workflows/ci.yml/badge.svg)](https://github.com/rxlee123/mcp-contract-lint-action/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/rxlee123/mcp-contract-lint-action)](https://github.com/rxlee123/mcp-contract-lint-action/releases/tag/v1.0.0) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Catch broken MCP tool schemas and incompatible parameter changes before merging. This MIT-licensed GitHub Action reads local JSON snapshots with Python 3.12 and the standard library. It never calls an MCP server.
 
 ## Quick start
