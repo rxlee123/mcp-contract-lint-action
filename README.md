@@ -75,6 +75,8 @@ python3.12 -m pytest -q
 
 The linter is free under the [MIT license](LICENSE). For server implementation examples, the [MCP Server Production Starter Kit ($19)](https://rxlee3.gumroad.com/l/cjxqmp) includes production stdio and HTTP templates, 79 tests and 20 HTTP contract tests. The [Complete 5-in-1 AI Agent & MCP Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg) includes 521 tests and saves $52 compared with separate purchases. [Browse the storefront](https://rxlee123.github.io/).
 
+The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) saves $80 compared with buying all seven kits separately.
+
 ## RannyX tools, servers & services
 
 Try [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
