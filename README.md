@@ -79,6 +79,8 @@ The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) saves $
 
 ## RannyX tools, servers & services
 
+After linting the saved manifest, check the server’s live `tools/list` response with the [MCP Stdio Health Probe CLI](https://gist.github.com/rxlee123/e3f600e66ce439f06cbd54da51618377).
+
 For capacity planning after contract checks, estimate MCP queue saturation with [mcp_concurrency_audit.py](https://gist.github.com/rxlee123/141a40d74fc64af9a9d3bf39735cdded).
 Compare timeout budgets in the [MCP Concurrency & Timeout Planner](https://rxlee123.github.io/tools/mcp-latency-concurrency-planner.html).
 
