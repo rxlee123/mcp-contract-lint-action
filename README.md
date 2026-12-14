@@ -80,6 +80,7 @@ The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) saves $
 ## RannyX tools, servers & services
 
 For capacity planning after contract checks, estimate MCP queue saturation with [mcp_concurrency_audit.py](https://gist.github.com/rxlee123/141a40d74fc64af9a9d3bf39735cdded).
+Compare timeout budgets in the [MCP Concurrency & Timeout Planner](https://rxlee123.github.io/tools/mcp-latency-concurrency-planner.html).
 
 Try [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
 
